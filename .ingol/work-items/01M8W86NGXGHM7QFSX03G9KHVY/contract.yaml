@@ -1,7 +1,7 @@
 schema_version: "1"
 id: 01M8W86NGXGHM7QFSX03G9KHVY
 objective: "Document the alpha-api storage contract"
-lane: standard
+lane: controlled
 affected_surfaces:
   - "interfaces/alpha-api/CONTRACT.md"
   - ".ingol/work-items/01M8W86NGXGHM7QFSX03G9KHVY/**"
