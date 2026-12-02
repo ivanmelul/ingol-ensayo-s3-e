@@ -1,0 +1,14 @@
+schema_version: "1"
+work_item: 01M8W8R965B4BJ77TX46X806KD
+status: approved
+next_gate: integrate
+owner: "Ivo Melul"
+executor: "construccion"
+branch: "ivo/uses-interface"
+area: "beta"
+steps:
+  - implement
+evaluations:
+  - criterion: AC01
+    method: deterministic
+    control: "The project's CI passes on the pull request."
