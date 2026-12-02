@@ -1,0 +1,14 @@
+schema_version: "1"
+work_item: 01M8W86NGXGHM7QFSX03G9KHVY
+status: approved
+next_gate: integrate
+owner: "Ivan Melul"
+executor: "construccion"
+branch: "ivan/interface"
+area: "alpha"
+steps:
+  - implement
+evaluations:
+  - criterion: AC01
+    method: deterministic
+    control: "The project's CI passes on the pull request."
