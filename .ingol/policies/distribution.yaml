@@ -1,0 +1,14 @@
+schema_version: "1"
+areas:
+  - id: alpha
+    owner: ivanmelul
+    folders: [services/alpha]
+  - id: beta
+    owner: ivomelul
+    folders: [services/beta]
+    after: [alpha]
+interfaces:
+  - id: alpha-api
+    provider: alpha
+    consumers: [beta]
+    folders: [interfaces/alpha-api]
